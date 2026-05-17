@@ -1,0 +1,15 @@
+[project]
+name = "make-ontology"
+version = "0.1.0"
+description = "Ontology implementation tutorial with rdflib and owlready2"
+requires-python = ">=3.13"
+dependencies = [
+    "rdflib>=7.0",
+    "owlready2>=0.50",
+    "gitpython>=3.1",
+    "networkx>=3.0",
+    "matplotlib>=3.9",
+    "notebook>=7.0",
+    "ipykernel>=6.0",
+    "python-pptx>=1.0.2",
+]
